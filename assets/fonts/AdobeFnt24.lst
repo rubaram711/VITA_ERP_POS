@@ -1,0 +1,30 @@
+%!Adobe-FontList 1.24
+%Locale:0xc01
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:NeueHaasGroteskTextPro
+FamilyName:Neue Haas Grotesk Text Pro
+StyleName:Regular
+FullName:Neue Haas Grotesk Text Pro
+MenuName:Neue Haas Grotesk Text Pro
+FamilyPrefix:NeueHaasGroteskTextPro
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:D:\Vita company\Vita Company Logo\Vita Company Brand Guidline Folder\Document fonts\NHaasGroteskTXPro-Rg.ttf
+DataFormat:sfntData
+hasSVG:no
+hasCOLR:no
+VariableFontType:TrueTypeVariableFont
+FileLength:167188
+FileModTime:1734738837
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,18,Neue Haas Grotesk Text Pro
+NameArray:0,Mac,4,Neue Haas Grotesk Text Pro
+NameArray:0,Win,1,Neue Haas Grotesk Text Pro
+NameArray:0,Win,16,Neue Haas Grotesk Text Pro
+%EndFont
+
